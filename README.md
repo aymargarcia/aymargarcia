@@ -6,7 +6,7 @@ Ayudo a PyMEs a transformar datos dispersos en decisiones rentables mediante arq
 ---
 
 ### 🚀 Proyecto Destacado: Auditor & Sanitizador RGPD Pre-NEXO
-Solución de diagnóstico y sanitización en el borde (*Edge / 5G MEC*) que combina **Pentaho PDI**, **R/Shiny** e **IA (NLP con `udpipe`)** para detectar datos personales en columnas estructuradas y texto libre, aplicando seudonimización criptográfica (`SHA-256`) antes de cargar los datos en entornos analíticos.
+Solución de diagnóstico y sanitización en el borde (*Edge / 5G MEC*) que combina **Pentaho PDI**, **R/Shiny** e **IA (NLP con `udpipe`)** para detectar datos personales en columnas estructuradas y texto libre, aplicando seudonimización criptográfica (`SHA-256`) antes de cargar los datos en entornos analíticos (Power BI / Microsoft Fabric).
 
 ---
 
