@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hola, soy Aymar García 👋
+**Analista de Datos, Consultora BI y Fundadora de SABERES·TECH**
 
-<!--
-**aymargarcia/aymargarcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ayudo a PyMEs a transformar datos dispersos en decisiones rentables mediante arquitectura **Big Data (ETL)**, **Power BI / Microsoft Fabric** e **Inteligencia Artificial aplicada**, integrando siempre **privacidad RGPD desde el diseño**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyecto Destacado: Auditor & Sanitizador RGPD Pre-NEXO
+Solución de diagnóstico y sanitización en el borde (*Edge / 5G MEC*) que combina **Pentaho PDI**, **R/Shiny** e **IA (NLP con `udpipe`)** para detectar datos personales en columnas estructuradas y texto libre, aplicando seudonimización criptográfica (`SHA-256`) antes de cargar los datos en entornos analíticos.
+
+---
+
+### 🛠️ Stack Tecnológico
+* **BI & Analítica:** Power BI, Microsoft Fabric, R (Shiny, dplyr, plotly, DT), SQL
+* **Big Data & ETL:** Pentaho Data Integration (PDI / Spoon)
+* **IA & Seguridad:** NLP (`udpipe`), Seudonimización (`SHA-256`), Cumplimiento RGPD, Git / GitHub
+
+---
+
+### 📫 Contacto
+* 🌐 Web: [saberes.tech](https://saberes.tech)
+* 💼 LinkedIn: [linkedin.com/in/aymargarcia](https://linkedin.com/in/aymargarcia)
+* 📧 Email: aymar.garcia@saberes.tech
